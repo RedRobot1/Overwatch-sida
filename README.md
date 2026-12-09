@@ -143,3 +143,7 @@ had to change multiple tags and add and remove sections since its very hard to f
 The rest of the time i just tried to figure out what to add to my character page or concept and abandoned ideas.
 
 (Simon) Fixed Flashpoint image. And im working on the main page banner and the other gamemode images.
+
+2026-12-09
+
+(Elliot) Theres nothing i can think of that i could add, especially now with there only being 2 lections left. I feel finished so its not like i didnt have time.
