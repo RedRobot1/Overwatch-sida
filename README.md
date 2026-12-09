@@ -146,4 +146,4 @@ The rest of the time i just tried to figure out what to add to my character page
 
 2026-12-09
 
-(Elliot) Theres nothing i can think of that i could add, especially now with there only being 2 lections left. I feel finished so its not like i didnt have time.
+(Elliot) Theres nothing i can think of that i could add, especially now with there only being 2 lessons left. I feel finished so its not like i didnt have time.
