@@ -147,3 +147,4 @@ The rest of the time i just tried to figure out what to add to my character page
 2026-12-09
 
 (Elliot) Theres nothing i can think of that i could add, especially now with there only being 2 lessons left. I feel finished so its not like i didnt have time.
+(Simon) I fixed the banner image to our likeing and fixed Style.css a little so that everything looked better than before. I'm unsure if the h1 looks too small  ut if i increase the size it might look bad due to the "Site" appearing under the "Overwatch Information" instead of next to it. 
