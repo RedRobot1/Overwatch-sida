@@ -9,6 +9,16 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+    /* ---------- Header: vit, liten rubrik ---------- */
+    .site-header h1 {
+      font-size: 1rem;
+      background: none;
+      -webkit-background-clip: initial;
+      background-clip: initial;
+      color: var(--ow-white);
+      text-shadow: none;
+    }
+
     /* ---------- Hero med bakgrundsbild + titel ---------- */
     .maps-hero {
       position: relative;
@@ -62,30 +72,33 @@
       border-color: var(--ow-orange);
     }
 
-   .gamemode-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 240px);  /* two tiles, each 240px wide */
-  justify-content: center;                  /* center the grid on the page */
-  gap: 1.5rem;
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 3rem 2rem;
-}
- .gamemode-tile {
-  position: relative;
-  width: 240px;
-  height: 240px;
-  border-radius: 6px;
-  overflow: hidden;
-  background-color: #000;
-  background-size: 190px 190px;   /* alla bilder får svart ram runt om */
-  background-repeat: no-repeat;
-  background-position: center;
-  border: 1px solid var(--ow-border);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  text-decoration: none;
-  display: block;
-}
+    /* ---------- Gamemode-rutor ---------- */
+    .gamemode-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 240px);
+      justify-content: center;
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 2rem;
+    }
+
+    .gamemode-tile {
+      position: relative;
+      width: 240px;
+      height: 240px;
+      border-radius: 6px;
+      overflow: hidden;
+      background-color: #000;
+      background-size: 190px 190px;
+      background-repeat: no-repeat;
+      background-position: center;
+      border: 1px solid var(--ow-border);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      text-decoration: none;
+      display: block;
+    }
+
     .gamemode-tile:hover {
       transform: translateY(-4px);
       border-color: var(--ow-orange);
@@ -135,21 +148,35 @@
       letter-spacing: 1px;
     }
 
-.gamemode-tile.wide {
-  grid-column: 1 / -1;
-  justify-self: center;
-}
-   @media (max-width: 700px) {
-  .gamemode-grid {
-    grid-template-columns: 240px;
-  }
-  .maps-hero h1 {
-    font-size: 1.8rem;
-  }
-}
+    .gamemode-tile.wide {
+      grid-column: 1 / -1;
+      justify-self: center;
+    }
+
+    @media (max-width: 700px) {
+      .gamemode-grid {
+        grid-template-columns: 240px;
+      }
+      .maps-hero h1 {
+        font-size: 1.8rem;
+      }
+    }
   </style>
 </head>
 <body>
+
+  <!-- ---------- SITE NAVIGATION ---------- -->
+  <header class="site-header">
+    <h1>OVERWATCH HUB</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="characters.html">Heroes</a></li>
+        <li><a href="MapsandGamemodes.html">Maps and Gamemodes</a></li>
+        <li><a href="Conceptsandabandonedideas.html">Concepts and Abandoned ideas</a></li>
+      </ul>
+    </nav>
+  </header>
 
   <div class="maps-hero">
     <a href="index.html" class="back-link">&larr; Tillbaka</a>
@@ -204,7 +231,7 @@
   </section>
 
   <footer>
-  Fan made project.
+    Fan made project.
   </footer>
 
 </body>
